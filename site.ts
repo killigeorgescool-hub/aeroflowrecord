@@ -6,7 +6,7 @@ export const site = {
 
 export const contactForm = {
   name: 'contact-aeroflowrecord',
-  email: '',
+  email: 'aeroflowrecord@gmail.com',
 }
 
 type Feature = {
@@ -62,4 +62,3 @@ export const news = [
     link: { label: 'Proposer une démo', href: '#contact' },
   },
 ]
-
